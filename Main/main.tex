@@ -1,0 +1,148 @@
+%-------------------------
+% Rover Resume - Asad Chaudhary (Citi-Tailored)
+%------------------------
+\documentclass[10.5pt]{article}
+\usepackage[top=0.55in, bottom=0.55in, left=0.7in, right=0.7in, a4paper]{geometry}
+\setcounter{secnumdepth}{0}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{parskip}
+\usepackage{textcomp}
+
+% Section formatting
+\titleformat{\section}{\normalsize\bfseries\uppercase}{}{}{}[\titlerule]
+\titlespacing{\section}{0pt}{6pt}{3pt}
+\titleformat{\subsection}[runin]{\bfseries}{}{0pt}{}
+\titlespacing{\subsection}{0pt}{5pt}{2pt}
+\titleformat{\subsubsection}[runin]{\itshape}{}{0pt}{}
+\titlespacing{\subsubsection}{0pt}{1pt}{2pt}
+
+% List formatting
+\setlist[itemize]{noitemsep, topsep=2pt, partopsep=0pt, parsep=0pt, left=12pt}
+\setlist[enumerate]{noitemsep, topsep=2pt, partopsep=0pt, parsep=0pt, left=0pt}
+\setlist[description]{noitemsep, topsep=2pt, partopsep=0pt, parsep=0pt}
+
+\pagestyle{empty}
+\pdfgentounicode=1
+\hypersetup{colorlinks=false}
+
+\begin{document}
+
+%--- HEADER ---%
+\begin{center}
+  {\LARGE\bfseries ASAD CHAUDHARY}\\[4pt]
+  {\small
+    \textsf{Ph:}~+91\,8999956901 \enspace\textbullet\enspace
+    \textsf{Mail:}~\href{mailto:asadchaudhry02@gmail.com}{asadchaudhry02@gmail.com} \enspace\textbullet\enspace
+    \textsf{in}~\href{https://linkedin.com/in/asad-chaudhary}{linkedin.com/in/asad-chaudhary} \enspace\textbullet\enspace
+    \textsf{GitHub:}~\href{https://github.com/Asad4540}{github.com/Asad4540} \enspace\textbullet\enspace
+    \textsf{LeetCode:}~\href{https://leetcode.com/u/asxd07}{leetcode.com/u/asxd07}
+  }
+\end{center}
+
+\vspace{4pt}
+
+%--- PROFESSIONAL SUMMARY ---%
+\section{Professional Summary}
+\vspace{2pt}
+Full-Stack Software Developer with 3+ years of experience designing and delivering scalable web applications, with expert-level proficiency in React.js (hooks, Context API, component lifecycle, advanced patterns), Redux, and modern JavaScript (ES6+). Adept at building high-performance UI systems, RESTful APIs, and microservices architectures. Demonstrated ability to operate independently, mentor junior developers, and collaborate with cross-functional stakeholders in Agile environments. Strong analytical and problem-solving skills evidenced by 500+ LeetCode solutions (Top 3\% globally).
+
+\vspace{4pt}
+
+%--- TECHNICAL SKILLS ---%
+\section{Technical Skills}
+\vspace{2pt}
+\begin{description}[itemsep=1pt, labelwidth=1.4in, leftmargin=1.5in, font=\bfseries]
+  \item[Frontend]      React.js, Redux (Thunk/Saga), Context API, JavaScript (ES6+), TypeScript, HTML5, CSS3, Sass, Responsive Design, Webpack, Babel, Angular
+  \item[Testing]       Jest, React Testing Library
+  \item[Backend]       Node.js, Express.js, Flask, Django, RESTful APIs
+  \item[Databases]     MongoDB, PostgreSQL
+  \item[DevOps/Tools]  Git, GitHub Actions, Jira, Confluence, CI/CD, Docker, Nginx, PM2, GCP, AWS (S3, EC2)
+  \item[Languages]     JavaScript, TypeScript, Python, Java
+  \item[Concepts]      Microservices, Agile/Scrum, Cross-browser Compatibility, Performance Optimization
+\end{description}
+
+\vspace{4pt}
+
+%--- EXPERIENCE ---%
+\section{Experience}
+\vspace{2pt}
+
+\noindent\textbf{Vereigen Media Pvt Ltd} \hfill Kharadi, Pune\\
+\textit{Software Developer} \hfill \textit{May 2024 -- Present}
+\begin{itemize}
+  \item Engineered advanced React.js component architectures leveraging hooks, Context API, and Redux for state management, delivering a client-facing dashboard that improved UI response time by 40\% and enhanced overall user experience.
+  \item Applied Redux Thunk middleware to manage complex asynchronous data flows in the React frontend, reducing race conditions and improving application reliability.
+  \item Architected a microservices-based backend system using Node.js and Express.js, improving API performance by 35\% and enabling independent scaling of services.
+  \item Optimized MongoDB query performance through strategic indexing and query restructuring, reducing average response time by 25\%.
+  \item Designed and implemented CI/CD pipelines using GitHub Actions, accelerating deployment cycles by 20\% and reducing manual release overhead.
+  \item Served as technical advisor and coach to junior analysts, conducting code reviews and establishing coding standards across the team.
+\end{itemize}
+
+\vspace{3pt}
+
+\noindent\textbf{Arkentech Technologies} \hfill Vimanagar, Pune\\
+\textit{Software Developer} \hfill \textit{July 2023 -- May 2024}
+\begin{itemize}
+  \item Built responsive, cross-browser-compatible React.js interfaces with CSS/Sass, implementing reusable component libraries that improved customer satisfaction scores by 18\%.
+  \item Applied ES6+ JavaScript patterns including async/await, destructuring, and DOM manipulation to optimize component rendering and reduce page load times.
+  \item Integrated front-end build tools (Webpack, npm) to streamline asset bundling and improve production build performance.
+  \item Implemented automated web scraping pipelines using Python (BeautifulSoup), reducing manual data processing effort by 30\% and eliminating a class of production data-entry bugs.
+  \item Participated in Agile sprints, contributing to sprint planning, daily standups, and retrospectives to consistently deliver features on time.
+\end{itemize}
+
+\vspace{4pt}
+
+%--- PROJECTS ---%
+\section{Projects}
+\vspace{4pt}
+
+\noindent\textbf{Automated Email Template Platform} \hfill \textit{React.js, Redux, WebSocket, Node.js, Python, MongoDB}
+\begin{itemize}
+  \item Built a full-stack marketing automation tool with a React.js + Redux frontend, enabling real-time template previews via WebSocket and reducing template generation time by 60\%.
+  \item Implemented CSS-in-JS and responsive design principles to ensure email templates rendered accurately across all major clients and screen sizes.
+  \item Automated data ingestion via Excel inputs; extracted structured content from client websites using Python (BeautifulSoup) and DOM selectors, eliminating manual copy-paste workflows.
+  \item Deployed on Nginx and PM2 with PM2 cluster mode, achieving zero-downtime restarts for a high-volume marketing operation.
+\end{itemize}
+
+\vspace{3pt}
+
+\noindent\textbf{E-Commerce Data Pipeline} \hfill \textit{Python, Django, AWS (S3/EC2), Docker}
+\begin{itemize}
+  \item Automated large-scale e-commerce data ingestion pipelines, reducing end-to-end processing time by 40\% through parallelization and optimized ETL logic.
+  \item Designed and deployed RESTful APIs for third-party payment gateway integration, improving system modularity and enabling rapid onboarding of new payment providers.
+  \item Containerized the application with Docker and deployed on AWS EC2, improving environment consistency and reducing deployment issues.
+\end{itemize}
+
+\vspace{4pt}
+
+%--- EDUCATION ---%
+\section{Education}
+\vspace{2pt}
+
+\noindent\textbf{Ajeenkya DY Patil University, Pune} \hfill \textit{Aug 2024 -- May 2025}\\
+Master of Computer Applications \hfill GPA: 8.05 / 10
+
+\vspace{3pt}
+
+\noindent\textbf{Ness Wadia College (SPPU), Pune} \hfill \textit{Jun 2020 -- May 2023}\\
+Bachelor of Computer Applications \hfill GPA: 8.55 / 10
+
+\vspace{4pt}
+
+%--- ACHIEVEMENTS ---%
+\section{Achievements \& Awards}
+\vspace{2pt}
+\begin{enumerate}[label=\null, left=0pt, itemsep=2pt]
+  \item \textbf{Gold Medalist} -- Inter-College DSA Code Battle, IISM, Pune. \hfill 2026 \href{https://www.linkedin.com/posts/asad-chaudhary_frontenddevelopment-webdevelopment-uiux-activity-7443618718993100800-oRrN}{\small[\,View\,]}
+  \item \textbf{Gold Medalist} -- Inter-College Art to App Competition, Christ University, Pune. \hfill 2026 \href{https://www.linkedin.com/posts/asad-chaudhary_technoutsav2026-frontenddevelopment-webengineering-activity-7433515103733395456-6rWL}{\small[\,View\,]}
+  \item \textbf{Gold Medalist} -- Inter-College Web Design \& Development Competition, MIT ASCS, Pune. \hfill 2026 \href{https://www.linkedin.com/posts/asad-chaudhary_webdevelopment-webdesign-competition-activity-7420839112179499014-MiKE}{\small[\,View\,]}
+  \item \textbf{LeetCode Top 3\%} -- Solved 500+ algorithmic problems; ranked among top competitive programmers globally. \hfill 2026 \href{https://leetcode.com/u/asxd07/}{\small[\,View\,]}
+  \item \textbf{Google Arcade Cohort Winner} -- Recognised for excellence in cloud and development challenges; received official Google recognition. \hfill 2026 \href{https://www.linkedin.com/posts/asad-chaudhary_devfestmumbai-techcommunity-learningbydoing-activity-7408196483579052033-TtkW}{\small[\,View\,]}
+  \item \textbf{Creative Maestro Award} -- R\&R Program, Vereigen Media; awarded for technical excellence and innovation. \hfill 2025 \href{https://www.linkedin.com/posts/asad-chaudhary_grateful-webdevelopment-teamwork-activity-7395420033352380416-mApP}{\small[\,View\,]}
+  \item \textbf{1st Runner-Up, VM Hackathon} -- Recognised for rapid development and innovative solution design under pressure. \hfill 2025 \href{https://www.linkedin.com/posts/asad-chaudhary_hackathon-grateful-teamwork-activity-7237054862964776960-rWwe}{\small[\,View\,]}
+  \item \textbf{Mr.\ Fresher} -- Ajeenkya DY Patil University, Pune; selected for personality, confidence, and campus presence. \hfill 2024 \href{https://www.linkedin.com/posts/asad-chaudhary_mrfresher2024-dypatilcollege-collegelife-activity-7263729363630612480-Lu4Y}{\small[\,View\,]}
+\end{enumerate}
+
+\end{document}
